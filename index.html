@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Asteroids Arcade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="game-container">
+        <div id="ui-overlay">
+            <div class="stats">SCORE: <span id="score-val">0</span></div>
+            <div class="stats">LIVES: <span id="lives-val">3</span></div>
+        </div>
+
+        <canvas id="gameCanvas"></canvas>
+
+        <div id="controls-hint">
+            W/UP: THRUST | A-D/LEFT-RIGHT: ROTATE | SPACE: FIRE
+        </div>
+
+        <div id="game-over" class="game-over">
+            <h2>GAME OVER</h2>
+            <button onclick="resetGame()">RESTART SYSTEM</button>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
